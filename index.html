@@ -1,0 +1,62 @@
+        <!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">  <!-- Navbar -->  <nav class="fixed top-0 left-0 w-full bg-gray-800 shadow-lg z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-400">MyPortfolio</h1>
+      <div class="space-x-6 hidden md:flex">
+        <a href="#home" class="hover:text-blue-400">Home</a>
+        <a href="#about" class="hover:text-blue-400">About</a>
+        <a href="#projects" class="hover:text-blue-400">Projects</a>
+        <a href="#contact" class="hover:text-blue-400">Contact</a>
+      </div>
+    </div>
+  </nav>  <!-- Hero Section -->  <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-4">
+    <h2 class="text-4xl md:text-6xl font-bold">Hi, I'm <span class="text-blue-400">Faishol</span></h2>
+    <h3 class="text-2xl mt-4 text-gray-300"><span id="typed"></span></h3>
+    <a href="#projects" class="mt-8 px-6 py-3 bg-blue-500 hover:bg-blue-600 rounded-full shadow-lg">View My Work</a>
+  </section>  <!-- About Section -->  <section id="about" class="py-20 max-w-5xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">About Me</h2>
+    <p class="text-gray-300 text-lg leading-relaxed text-center">
+      I'm a passionate web developer who loves building modern, responsive, and interactive websites using HTML, CSS, and JavaScript. I enjoy learning new technologies and improving my coding skills every day.
+    </p>
+  </section>  <!-- Projects Section -->  <section id="projects" class="py-20 bg-gray-800 px-6">
+    <h2 class="text-3xl font-bold text-center mb-12">My Projects</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-gray-700 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Project 1</h3>
+        <p class="text-gray-300">A modern responsive landing page built with Tailwind CSS.</p>
+      </div>
+      <div class="bg-gray-700 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Project 2</h3>
+        <p class="text-gray-300">A JavaScript game with fun interactivity and animations.</p>
+      </div>
+      <div class="bg-gray-700 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Project 3</h3>
+        <p class="text-gray-300">A portfolio website showcasing my skills and projects.</p>
+      </div>
+    </div>
+  </section>  <!-- Contact Section -->  <section id="contact" class="py-20 max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Contact Me</h2>
+    <form class="space-y-6">
+      <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg bg-gray-700 text-white focus:outline-none">
+      <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg bg-gray-700 text-white focus:outline-none">
+      <textarea placeholder="Your Message" rows="5" class="w-full p-3 rounded-lg bg-gray-700 text-white focus:outline-none"></textarea>
+      <button class="w-full p-3 bg-blue-500 hover:bg-blue-600 rounded-lg font-semibold">Send</button>
+    </form>
+  </section>  <!-- Footer -->  <footer class="bg-gray-800 py-6 text-center text-gray-400">
+    <p>© 2025 MyPortfolio. All rights reserved.</p>
+  </footer>  <!-- Typed.js Effect -->  <script>
+    var typed = new Typed('#typed', {
+      strings: ['Web Developer', 'UI/UX Enthusiast', 'Tech Learner'],
+      typeSpeed: 70,
+      backSpeed: 50,
+      loop: true
+    });
+  </script></body>
+</html>
